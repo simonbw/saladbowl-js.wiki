@@ -1,5 +1,4 @@
-Process
--------
+
 ### Feature Development
  - Features should be developed in *feature branches* branched from the integration branch.
  - When a feature is complete, a pull request should be opened from the feature branch onto integration.
